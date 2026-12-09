@@ -1,0 +1,6 @@
+smolagents[litellm]>=1.26
+gradio[mcp]>=6.0
+astropy>=7.0
+matplotlib
+numpy
+python-dotenv
