@@ -45,3 +45,7 @@ def plot_utilisation(a: float, p: float, max_window: int, path: str = "utilisati
     plt.savefig(path, dpi=120)
     plt.close()
     return path
+
+
+###Simulation doesn't match the formula in telecom_tools.py exactly for go-back-n, but it's close enough for a sanity check. This is because in real go-back-n, the window slides continously and the no. of frames wasted for 
+###each error is K = W and in the simulation frames are sent as bursts, so K = W - k where k is the lost frame's position.
