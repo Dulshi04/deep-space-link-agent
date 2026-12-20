@@ -25,17 +25,17 @@ def test_frame_error_prob():
     assert math.isclose(frame_error_prob(1e-6, 1000), 1 - (1 - 1e-6) ** 1000)
 
 
-# def test_simulation_matches_theory():
-#     a, w, p = 10.0, 8, 0.05
-#     for proto in ("stop_and_wait", "selective_repeat"):
-#         sim = simulate_utilisation(proto, a, w, p)
-#         assert abs(sim - utilisation(proto, a, w, p)) < 0.02
+def test_simulation_matches_theory():
+    a, w, p = 10.0, 8, 0.05
+    for proto in ("stop_and_wait", "selective_repeat"):
+        sim = simulate_utilisation(proto, a, w, p)
+        assert abs(sim - utilisation(proto, a, w, p)) < 0.02
 
 
-# def test_mars_link_shape():
-#     r = analyse_link(225e9, 2e6, 8000, 1e-7, 1024)
-#     assert r["protocols"]["stop_and_wait"]["utilisation"] < 0.001
-#     assert r["window_needed_for_full_pipe"] > 100_000
+def test_mars_link_shape():
+    r = analyse_link(225e9, 2e6, 8000, 1e-7, 1024)
+    assert r["protocols"]["stop_and_wait"]["utilisation"] < 0.001
+    assert r["window_needed_for_full_pipe"] > 100_000
 
 
 def test_my_day1_mars_calculation():
