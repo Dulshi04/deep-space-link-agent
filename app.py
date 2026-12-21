@@ -1,12 +1,16 @@
 """Gradio web app + MCP server for the Deep Space Link Agent."""
-import gradio as gr
-
+import gradio as gr 
+import spaces
 import space
 import telecom_tools as tt
 from agent import build_agent
 from simulate import plot_utilisation
 
 agent = build_agent()
+
+@spaces.GPU(duration=1)
+def _zerogpu_placeholder():
+    return None
 
 def chat(message, history):
     """Chat with the agent (not exposed as an MCP tool)."""
