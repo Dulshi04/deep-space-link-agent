@@ -86,5 +86,5 @@ def build_agent() -> ToolCallingAgent:
 
 if __name__ == "__main__":
     agent = build_agent()
-    print(agent.run("Why do real deep space missions not use plain Stop-and-Wait?"))
+    print(agent.run("Why do real deep space missions not use plain Stop-and-Wait?dd"))
    
