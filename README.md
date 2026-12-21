@@ -21,7 +21,7 @@ It uses **real planetary distances** (astropy) and **data link layer theory**
 (Stop-and-Wait, Go-Back-N and Selective Repeat ARQ, CRC) through tool calls,
 and exposes the same tools as an **MCP server**.
 
-**Live demo:** https://huggingface.co/spaces/YOUR_HF_USERNAME/deep-space-link-agent
+**Live demo:** https://huggingface.co/spaces/Dulshi/deep-space-link-agent
 
 ## Why this is interesting
 At Mars distance the one-way delay is minutes, so a = T_prop / T_frame is
