@@ -23,6 +23,11 @@ and exposes the same tools as an **MCP server**.
 
 **Live demo:** https://huggingface.co/spaces/Dulshi/deep-space-link-agent
 
+![Screenshot 5](images/5.png)
+![Screenshot 6](images/6.png)
+![Screenshot 7](images/7.png)
+![Screenshot 8](images/8.png)
+
 ## Why this is interesting
 At Mars distance the one-way delay is minutes, so a = T_prop / T_frame is
 in the hundreds of thousands. Stop-and-Wait uses well under 0.01% of the link,
@@ -39,7 +44,7 @@ Gradio also serves link_calculator and crc as an MCP server at /gradio_api/mcp/
     python app.py
     pytest -q
 
-## Screenshots
+## Screenshots 
 
 ![Screenshot 1](images/1.png)
 
@@ -48,3 +53,8 @@ Gradio also serves link_calculator and crc as an MCP server at /gradio_api/mcp/
 ![Screenshot 3](images/3.png)
 
 ![Screenshot 4](images/4.png)
+
+
+
+
+
