@@ -29,7 +29,7 @@ and exposes the same tools as an **MCP server**.
 ![Screenshot 8](images/8.png)
 
 ## Why this is interesting
-At Mars distance the one-way delay is minutes, so a = T_prop / T_frame is
+At long distance (eg: distance between earth and mars) the one-way delay is minutes, so a = T_prop / T_frame is
 in the hundreds of thousands. Stop-and-Wait uses well under 0.01% of the link,
 and a sliding window needs a window of hundreds of thousands of frames to keep it full.
 
@@ -44,7 +44,7 @@ Gradio also serves link_calculator and crc as an MCP server at /gradio_api/mcp/
     python app.py
     pytest -q
 
-## Screenshots 
+## Screenshots of a full run
 
 ![Screenshot 1](images/1.png)
 
