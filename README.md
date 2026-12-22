@@ -38,3 +38,13 @@ Gradio also serves link_calculator and crc as an MCP server at /gradio_api/mcp/
     echo LLM_API_KEY=your_key > .env
     python app.py
     pytest -q
+
+## Screenshots
+
+![Screenshot 1](images/1.png)
+
+![Screenshot 2](images/2.png)
+
+![Screenshot 3](images/3.png)
+
+![Screenshot 4](images/4.png)
